@@ -23,7 +23,11 @@ Auth::routes();
 
 Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
 
+// Laravel
+
 Route::resource('/posts', PostController::class);
+
+// First Way
 
 Route::get('/livewire/posts', [PostController::class, 'index_livewire'])->name('posts.index_livewire');
 
@@ -35,3 +39,7 @@ Route::get('/livewire/post/{post_id}/edit', [PostController::class, 'edit_livewi
 Route::get('/livewire/post/{post_id}/show', [PostController::class, 'show_livewire'])->name('posts.show_livewire');
 
 Route::get('/livewire/post/{post_id}/show', [PostController::class, 'delete_livewire'])->name('posts.delete_livewire');
+
+// Second Way
+
+Route::get('/dynamic/posts', [PostController::class, 'index_dynamic'])->name('posts.index_dynamic');

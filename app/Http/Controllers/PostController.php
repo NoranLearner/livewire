@@ -34,6 +34,10 @@ class PostController extends Controller
         return view('frontend.index_livewire');
     }
 
+    public function index_dynamic(){
+        return view('frontend.index_dynamic');
+    }
+
     /**
      * Show the form for creating a new resource.
      */

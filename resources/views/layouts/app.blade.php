@@ -63,8 +63,9 @@
                                 </a>
 
                                 <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                                    <a class="dropdown-item" href="{{ route('logout') }}" onclick="event.preventDefault();
-                                                             document.getElementById('logout-form').submit();">
+                                    <a class="dropdown-item" href="{{ route('logout') }}"
+                                        onclick="event.preventDefault();
+                                                                                 document.getElementById('logout-form').submit();">
                                         {{ __('Logout') }}
                                     </a>
 
@@ -80,19 +81,9 @@
         </nav>
 
         <main class="py-4">
-            @include('partials.flash')
             @yield('content')
         </main>
     </div>
-
-    {{--
-    <script>
-        $(function () {
-            $('#alert-session').fadeTo(5000, 500).slideUp(500, function () {
-                $(this).slideUp(500);
-            });
-        });
-    </script> --}}
 
     {{-- For Livewire --}}
     @livewireScripts
